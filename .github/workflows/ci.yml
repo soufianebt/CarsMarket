@@ -44,7 +44,7 @@ jobs:
           distribution: temurin
           java-version: 17
           cache: maven
-      - run: bash mvnw --batch-mode verify
+      - run: bash mvnw --batch-mode clean verify
       - uses: actions/upload-artifact@v4
         with:
           name: backend-package
