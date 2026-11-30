@@ -1,10 +1,9 @@
 import React from 'react';
-import {Component} from "react";
 import {Card, Col, Row} from "react-bootstrap";
 import Form from 'react-bootstrap/Form'
 import {Button} from "react-bootstrap";
 import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
-import {faList, faSave, faPlusSquare, faUndo} from "@fortawesome/free-solid-svg-icons";
+import {faSave, faPlusSquare, faUndo} from "@fortawesome/free-solid-svg-icons";
 import axios  from "axios";
 import MyToast  from "./myToast";
 

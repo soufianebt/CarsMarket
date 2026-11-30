@@ -1,5 +1,4 @@
 import React from 'react';
-import {Component} from "react";
 import {Table} from "react-bootstrap";
 import {Card} from "react-bootstrap";
 import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
