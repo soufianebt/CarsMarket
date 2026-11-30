@@ -1,12 +1,8 @@
 import React from "react";
-import NavigationBar from "./NavigationBar";
-import {Container, Row} from "react-bootstrap";
-import {Col} from "reactstrap";
 import Footer from "./Footer";
 class  Bienvenue extends React.Component{
 
    render() {
-       const marginTop={marginTop:"20px"};
        return (
            <div className="jumbotron m-3">
                <h1>
